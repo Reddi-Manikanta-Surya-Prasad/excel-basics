@@ -1,4 +1,5 @@
-RibbonThe Ribbon is the main command strip organized into Tabs (Home, Insert, Page Layout, Formulas, Data, Review, View), Groups (Clipboard, Font, Alignment, Number), command buttons, and small Dialog Launchers for deeper settings.
+**Ribbon**:
+The Ribbon is the main command strip organized into Tabs (Home, Insert, Page Layout, Formulas, Data, Review, View), Groups (Clipboard, Font, Alignment, Number), command buttons, and small Dialog Launchers for deeper settings.
 
 <img width="479" height="291" alt="image" src="https://github.com/user-attachments/assets/ecf54975-0022-4807-992b-5fc430cdb956" />
 
