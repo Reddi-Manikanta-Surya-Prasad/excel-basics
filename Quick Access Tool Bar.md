@@ -2,6 +2,7 @@
 Both sit at the very top of the Excel window. The Title Bar identifies your active file and window controls, while the Quick Access Toolbar (QAT) gives you pinned one-click actions regardless of which Ribbon tab is open.
 
 
+<img width="959" height="248" alt="Screenshot 2026-12-31 181313" src="https://github.com/user-attachments/assets/6584a150-6816-4f23-bb5c-75501f7f1ee3" />
 
 
 
